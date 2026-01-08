@@ -66,7 +66,7 @@ export default function RegistrationForm() {
       const token = await window.grecaptcha.execute('6LczrR0rAAAAAOgAYqgFiME6l-Sl5bs1ErIKJQla', { action: 'submit' });
   
   
-      await axios.post('https://www.jeddah-vision.com/expo-registration', {
+      await axios.post('https://www.jeddah-vision.com/expo-registration?event=hXTTe5gK4g', {
         ...data,
         captchaToken: token,
       });
