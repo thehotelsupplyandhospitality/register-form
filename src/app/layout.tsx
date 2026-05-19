@@ -15,7 +15,7 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: "Explore ASEAN Expo Highlights and Experiences",
   description:
-    "Discover unparalleled opportunities for business growth, innovation, and cultural exchange at the ASEAN Expo 2025—where industries, investors, and nations converge.",
+    "Discover unparalleled opportunities for business growth, innovation, and cultural exchange at the ASEAN Expo 2026 — where industries, investors, and nations converge.",
 };
 
 export default function RootLayout({

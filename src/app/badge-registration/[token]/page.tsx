@@ -93,7 +93,7 @@ export default function BadgePage() {
               <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:4px">
                
               </div>
-              <div style="font-weight:bold;text-align:center; padding-top: 3px;"> 27 – 29 October 2025 (Monday–Wednesday)</div>
+              <div style="font-weight:bold;text-align:center; padding-top: 3px;"> 06 – 08 August 2026 (Thu-Sat)</div>
               <div style="text-align:center; padding-bottom: 8px;">Jeddah Exhibition Center</div>
             </div>
 
