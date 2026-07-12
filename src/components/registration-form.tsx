@@ -70,7 +70,7 @@ export default function RegistrationForm() {
       );
 
       await axios.post(
-        "https://www.jeddah-vision.com/expo-registration?event=hXTTe5gK4g",
+        "https://www.jeddah-vision.com/expo-registration?event=asean9eK4GmTx7",
         {
           ...data,
           captchaToken: token,
